@@ -1,7 +1,7 @@
 {
   "version": "2.1.2",
-  "url": "https://raw.githubusercontent.com/finegroupofcompany/zorva_updates/main/ZORVA.apk",
-  "sha256": "a5f6af5e36771247388a970920733827cebdf29bff637ae9857f67e1a8a1b54e",
-  "notes": "Update popup now appears automatically.",
+  "url": "https://github.com/USER/REPO/releases/download/android-v2.1.2/ZORVA.apk",
+  "sha256": "<the hash from step 1, lowercase, 64 characters>",
+  "notes": "What is new",
   "mandatory": false
 }
