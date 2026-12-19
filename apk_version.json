@@ -1,0 +1,7 @@
+{
+  "version": "2.1.0",
+  "url": "https://github.com/finegroupofcompany/zorva_updates/releases/download/android-v2.1.0/ZORVA.apk",
+  "sha256": "af147c4a482249c72a4d075c08e226cc350489f77d9a8534301a63944f60a61e",
+  "notes": "In-app update: tap the download button next to Sign out.",
+  "mandatory": false
+}
