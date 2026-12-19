@@ -1,7 +1,7 @@
 {
   "version": "2.1.2",
   "url": "https://github.com/finegroupofcompany/zorva_updates/releases/download/android-v2.1.2/ZORVA.apk",
-  "sha256": "64 எழுத்துகள் கொண்ட hash",
-  "notes": "What's New",
+  "sha256": "<மேலே வந்த 64 எழுத்து hash>",
+  "notes": "Update popup now appears automatically.",
   "mandatory": false
 }
